@@ -1,5 +1,11 @@
 This is a partial list based on a scraper that has been running for about a week. It's alphabetical, so you can sort of tell where the most help would be needed. Easiest way to geocode these locations would be to use http://www.latlong.net/
 
+To add in locations, you want to take a look at https://github.com/hitraffic/worker/blob/master/app/geocoders/prefetched_addresses.json.
+
+The address and location are the key and the value is an array containing the latitude and longitude (in that order). Submit a pull request updating this file with the latitude and longitude.
+
+More locations are falling through as ungeocoded, so this list will be continually updated.
+
 ```
 Address,Location
 10X H1E FWY,H1E EXIT 10
