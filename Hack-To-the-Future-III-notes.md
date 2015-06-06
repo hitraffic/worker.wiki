@@ -1,4 +1,4 @@
-* Load historical data int the database
+* Load historical data into the database
   * Future visualization
 
 * Clean up documentation, create website, etc.
