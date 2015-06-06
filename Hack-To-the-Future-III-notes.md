@@ -1,4 +1,4 @@
-* Load historical data into the database
+* Load historical data int the database
   * Future visualization
 
 * Clean up documentation, create website, etc.
@@ -15,6 +15,8 @@
 * Other potential data to share
   * Art Galleries
   * Food Trucks
+    * Need to find food truck info (Poni Askew?)
+    * Follow on twitter (geocode tweets)
   * New Businesses
 
 
@@ -25,6 +27,9 @@
 * Migrate to amazon aws from Digital Ocean
 * Load historical data into the database
 
+
+
+We discussed using the HiTraffic.org API created by George Lee for the latest DevLeague cohort.
 
 
 
