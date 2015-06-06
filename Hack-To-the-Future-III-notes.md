@@ -28,8 +28,9 @@
 * Load historical data into the database
 
 
+_The group discussed using the HiTraffic.org API created by George Lee for the latest DevLeague cohort. We explored the idea that this functionality could be expanded in the future to offer geo-coding of more local resources such as: food trucks, art galleries/murals, new businesses, and real-time crime data.  These datasets comprise other long term goals such as completing the iOS and Android app.  Other long term goals include: importing the entire historical traffic database, handling non-parsed data. The primary immediate goal is to provide a bridge with Citygram via the citygram-services repo._
 
-We discussed using the HiTraffic.org API created by George Lee for the latest DevLeague cohort.
+
 
 
 
