@@ -17,6 +17,7 @@
   * Food Trucks
     * Need to find food truck info (Poni Askew?)
     * Follow on twitter (geocode tweets)
+    * roaminghunger.com/hnl
   * New Businesses
 
 
@@ -28,7 +29,13 @@
 * Load historical data into the database
 
 
-_The group discussed using the HiTraffic.org API created by George Lee for the latest DevLeague cohort. We explored the idea that this functionality could be expanded in the future to offer geo-coding of more local resources such as: food trucks, art galleries/murals, new businesses, and real-time crime data.  These datasets comprise other long term goals such as completing the iOS and Android app.  Other long term goals include: importing the entire historical traffic database, handling non-parsed data. The primary immediate goal is to provide a bridge with Citygram via the citygram-services repo._
+_The group discussed using the HiTraffic.org API created by George Lee for the latest DevLeague cohort. We explored the idea that this functionality could be expanded in the future to offer geo-coding of other local resources such as: food trucks, art galleries/murals, new businesses, and real-time crime data.  These datasets comprise other long term goals such as completing the iOS and Android app.  Other long term goals include: importing the entire historical traffic database, handling non-parsed data. We identified the primary immediate goal of hosting the functionality on AWS and creating the data bridge with Citygram via the citygram-services repo._
+
+Tasks:
+* McKay - Host on AWS
+* George - Citygram-services data bridge
+* Melody - Indentify sources of data
+* Tiffany - Learn stack/node
 
 
 
